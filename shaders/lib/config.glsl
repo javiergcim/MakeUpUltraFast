@@ -22,6 +22,7 @@ Javier Garduño - GNU Lesser General Public License v3.0
 #define ENTITY_METAL          10400.0  // Metal-like glossy blocks
 #define ENTITY_SAND           10410.0  // Sand-like glossy blocks
 #define ENTITY_FABRIC         10440.0  // Fabric-like glossy blocks
+#define ENTITY_TRANSLUCENT    10030.0  // Translucent blocks like ice
 
 // Other constants
 #define ZENITH_SKY_RAIN_COLOR vec3(.7, .85, 1.0)

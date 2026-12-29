@@ -101,6 +101,7 @@ varying float isEndPortal;  // END PORTAL LIKE NEEDED
 
 #ifdef FOLIAGE_V
     varying float isFoliage;
+    varying float isTranslucent;
 #endif
 
 #if defined SHADOW_CASTING && !defined NETHER

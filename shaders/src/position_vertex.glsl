@@ -3,6 +3,7 @@ gl_Position = gl_ModelViewProjectionMatrix * gl_Vertex;
 #ifdef FOLIAGE_V  // Lógica optimizada para follaje y bloques generales
     
     isFoliage = 0.0;
+    isTranslucent = 0.0;
 
     // Comprobamos si la entidad actual es un tipo de follaje.
     bool isFoliageEntity = (
@@ -13,6 +14,10 @@ gl_Position = gl_ModelViewProjectionMatrix * gl_Vertex;
         mc_Entity.x == ENTITY_LEAVES ||
         mc_Entity.x == ENTITY_SMALLENTS_NW
     );
+
+    if (mc_Entity.x == ENTITY_TRANSLUCENT) {
+        isTranslucent = 0.4;
+    }
 
     vec4 viewPosition = gl_ModelViewMatrix * gl_Vertex;
     vec4 position = gbufferModelViewInverse * viewPosition;
